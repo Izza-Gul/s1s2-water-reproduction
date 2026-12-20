@@ -25,11 +25,11 @@ Release: **d3-final**. This is **not** the authors' code: their repository only 
 | `make_tables.py` | recomputes the report's tables from `results/` without a GPU |
 
 ## How to reproduce
-: python make_tables.py prints the main, cost, per-seed and extra-scene tables.
 1. Open the notebook in Google Colab and select a **T4 GPU**. Run the cells in order.
 2. **The data is streamed from Zenodo** (record 10.5281/zenodo.11278238, v1.0.1) with the `remotezip` library, so the 165 GB dataset is not downloaded and not stored here. Cropped tiles and model files are saved to your Google Drive (`s1s2_crops`, `seed_runs`).
 3. Zenodo returns HTTP 403 to requests without a browser-style `User-Agent` header, so the cells that download scenes send one.
 4. To recompute the tables from the raw files:
+It prints the main, cost, per-seed and extra-scene tables.
 ```
 pip install numpy
 python make_tables.py
